@@ -1,0 +1,5 @@
+{
+  "name": "Gemini PDF Logo Remover",
+  "description": "A professional tool that uses Gemini 3 Pro Image (2.5/3 series) to automatically detect and remove logos from the bottom-right corner of PDF pages, delivering 2K high-definition results.",
+  "requestFramePermissions": []
+}
